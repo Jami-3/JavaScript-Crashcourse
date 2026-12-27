@@ -1,5 +1,5 @@
-// Tenary Operator
+let age = 19;
+let hasId = false;
 
-let isRaining = true;
-
-isRaining ? console.log("It is raining") : console.log("It is not raining")
+let str = age >= 18 || hasId ? "You may enter the club" : "You may not enter the club"
+console.log(str)
