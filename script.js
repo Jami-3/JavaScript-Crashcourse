@@ -1,10 +1,4 @@
-// Functions
-// Function Declaration
-function greetUser (name, time) {
-    // console.log("Hello, Iman")
-    console.log(`Good ${time}, ${name}`);
+function sum (num1, num2) {
+    return 2 + 4
 }
-// Call the Function
-greetUser ("Iman", "morning")
-greetUser ("Alex", "morning")
-greetUser ("John", "morning")
+console.log(sum(5, 4))
