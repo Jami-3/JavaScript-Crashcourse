@@ -1,22 +1,20 @@
-// let array = [20, 15, 10, 30];
+// Looping through an array using the for loop
 
-// First element of an array
-// console.log(array[0]);
-// Last element of an array
-// console.log(array[array.length - 1]);
+// let people = [18, 20, 16, 15, 21]
+// for (let i = 0; i < people.length; ++i) {
+//   console.log(i)
+// }
 
-// Array push method
-// array.push("Bread");
+// Filter out the people who are not 18+ years old
+// ...without using the filter method
 
-// Array filter method
-// let filteredArray = array.filter((element) => element <= 15);
-// console.log(filteredArray);
-
-// Arrays Element Exercise
-// Filter out the people who are not 18+ years old.
-
-// i) [18, 20, 16, 15, 21]
+// [18, 20, 16, 15, 21]
 
 let people = [18, 20, 16, 15, 21];
-let adults = people.filter((element) => element >= 18);
-console.log(adults);
+let adults = [];
+for (let i = 0; i < people.length; ++i) {
+  if (people[i] >= 18) {
+    adults.push(people[i])
+  }
+}
+console.log(adults)
